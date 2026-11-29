@@ -50,7 +50,8 @@ crh demo --out demo
 架构与数据契约：[docs/architecture.md](docs/architecture.md) · 架构图：[docs/assets/architecture.svg](docs/assets/architecture.svg)。
 
 ### 最新 V0.5 实战推演档案（官网：[weixiayu.cn 中国区](https://weixiayu.cn/) ｜ [weixiayu.com 国际旗舰站](https://weixiayu.com/) ｜ [weixiayu.site AI Studio](https://weixiayu.site/)）
-- 🌍 [**最新（2026-11-28）— USTR 11/25「结构性产能过剩」301 裁定（14 个经济体 15%–35% 关税）：「中国+1」终结、通胀冲击与 1 月 5 日前 38 天企业生存剧本**](case_studies/ustr_301_overcapacity_14_economies_rehearsal.md)
+- ⛽ [**最新（2026-11-29）— 波斯湾周日定价空白期升级推演（渔船误击 + 伊朗战时财政危机）：3 道决定门、5 个早期信号与开盘前对冲压力测试**](case_studies/gulf_escalation_sunday_vacuum_rehearsal.md)
+- 🌍 [**USTR 11/25「结构性产能过剩」301 裁定（14 个经济体 15%–35% 关税）：「中国+1」终结、通胀冲击与 1 月 5 日前 38 天企业生存剧本**](case_studies/ustr_301_overcapacity_14_economies_rehearsal.md)
 - 🏛️ [**美国 Q3 GDP 修正争议：主权统计公信力、美债收益率与美联储政策压力测试**](case_studies/us_gdp_data_credibility_rehearsal.md)
 - 📉 [**2026 AI 泡沫破裂与 90 天宏观股票传染模型验证（$QQQ $SPY $NVDA $AVGO $MSFT）：97% 媒体警报 vs 5.7% 历史基准率**](case_studies/ai_bubble_2026_macro_contagion_rehearsal.md)
 - 🎯 [**老黄走钢丝与未来 90 天股市推演（$NVDA $AVGO $AMD $MSFT）：吃马斯克大单 vs 稳住四大云巨头**](case_studies/nvda_jensen_tightrope_90d_market_rehearsal.md) ｜ [90 天股市推演展厅页](https://weixiayu.com/jensen-tightrope-90d.html)
