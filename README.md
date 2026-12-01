@@ -10,7 +10,8 @@ Crisis Rehearsal rewinds a real reputation crisis to T−72h, gives a swarm-simu
 [![Reproduce](https://img.shields.io/badge/reproduce-82.2%25%20in%202%20commands-brightgreen)](data/repeat_v02/ci_summary.md)
 
 > **Architecture Update (2026-11-26):** All upstream external framework patches (`patches/`, `docs/patches.md`) have been removed. Our commercial engine (**Crisis Rehearsal Pro V0.5**, private build) is **100% in-house built** with zero upstream dependency. Official sites: [**weixiayu.com** (International Flagship)](https://weixiayu.com/) · [**weixiayu.cn** (China B2B Showcase)](https://weixiayu.cn/) · [**weixiayu.site** (Weixiayu AI Studio)](https://weixiayu.site/). Public verifiable case-study library:
-> - ⛽ [**NEW (Nov 29, 2026) — Persian Gulf Escalation in the Sunday Night Pricing Vacuum: 3 Decision Gates, 5 Early Signals & Pre-Open Hedge Stress Test**](case_studies/gulf_escalation_sunday_vacuum_rehearsal.md)
+> - 🖥️ [**NEW (Dec 1, 2026) — Iran Threatens Gulf AI Data Centers: Kinetic Risk Enters AI CapEx, Physical Fracture Points & 3-Gate Pre-Strike Decision Drill**](case_studies/gulf_ai_datacenter_kinetic_risk_drill.md)
+> - ⛽ [**Persian Gulf Escalation in the Sunday Night Pricing Vacuum: 3 Decision Gates, 5 Early Signals & Pre-Open Hedge Decision Drill**](case_studies/gulf_escalation_sunday_vacuum_rehearsal.md)
 > - 🌍 [**USTR Section 301 "Structural Overcapacity" Ruling (14 Economies, 15%–35% Tariffs): End of "China Plus One," Inflation Shock & 38-Day Playbook**](case_studies/ustr_301_overcapacity_14_economies_rehearsal.md)
 > - 🏛️ [**U.S. Q3 2026 GDP Revision Controversy: Sovereign Data Credibility, Treasury Yields & Fed Policy Stress Test**](case_studies/us_gdp_data_credibility_rehearsal.md)
 > - 📉 [**2026 AI Bubble & 90-Day Macro Equity Contagion Audit ($QQQ $SPY $NVDA $AVGO $MSFT): 97% Media Alarm vs. 5.7% Base Rate**](case_studies/ai_bubble_2026_macro_contagion_rehearsal.md)
