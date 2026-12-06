@@ -129,7 +129,7 @@ Run `crh verify`, `crh stats`, and `crh demo` completely offline with zero API k
 
 - **Public Evidence Workstation (this repo):** `AGPL-3.0` — offline 30-event backtest verification & public case-study library.
 - **Commercial Offerings (`Crisis Rehearsal Pro V0.5`, 100% in-house private build):**
-  - **48-Hour Custom Boardroom Pilot (`$1,500`)** — Send one anonymized crisis scenario; receive a custom-branded offline 90-minute HTML tabletop console, Decision Card, 4 timed injects & audit readout (`yepinggu66@gmail.com`).
+  - **48-Hour Custom Boardroom Pilot (`$1,500`)** — Send one anonymized crisis scenario; receive a custom-branded offline 90-minute HTML tabletop console, Decision Card, 4 timed injects & audit readout (`yepinggu6@gmail.com`).
   - **PR / Legal Agency White-Label Annual License (`$8,000/yr`)** — Unlimited offline client workshops with zero data egress.
   - **Full Proprietary IP Buyout (`$65,000+`)** — Complete MIT commercial repo (117/117 tests), case-study library & domains (`weixiayu.com/.cn/.site`).
 
@@ -145,7 +145,7 @@ If you use this in research or a report, cite it via [`CITATION.cff`](CITATION.c
 
 ## Pilot & contact
 
-**Notice: Free custom trial rehearsals are now closed.** Public interactive showcase demos remain viewable on [weixiayu.com](https://weixiayu.com/), and you can verify our 30-event backtest offline in this repo. For paid **48-hour custom boardroom pilots (`$1,500`)**, **white-label agency annual licenses (`$8,000/yr`)**, or **full IP buyout (`$65,000+`)**, email **yepinggu66@gmail.com** or DM [@PingguYe](https://x.com/PingguYe). International site: https://weixiayu.com · China B2B site: https://weixiayu.cn.
+**Notice: Free custom trial rehearsals are now closed.** Public interactive showcase demos remain viewable on [weixiayu.com](https://weixiayu.com/), and you can verify our 30-event backtest offline in this repo. For paid **48-hour custom boardroom pilots (`$1,500`)**, **white-label agency annual licenses (`$8,000/yr`)**, or **full IP buyout (`$65,000+`)**, email **yepinggu6@gmail.com** or DM [@PingguYe](https://x.com/PingguYe). International site: https://weixiayu.com · China B2B site: https://weixiayu.cn.
 
 ---
 
