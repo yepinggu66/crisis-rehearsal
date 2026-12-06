@@ -64,6 +64,6 @@ crh dynamics --title "Tightrope Regime 2" --shock 0.82 --delay 12 --sensitivity 
 
 - **Live 90-Min Interactive Boardroom Console**: https://weixiayu.com/jensen-musk-workshop.html
 - **Bilingual Visual Brief**: https://weixiayu.com/jensen-tightrope-90d.html
-- **Enterprise Licensing, White-Label PR/Legal Agency Workshops, or Strategic Acquisition Inquiries**: Contact `yepinggu6@gmail.com` or open a GitHub Discussion on `yepinggu66/crisis-rehearsal`.
+- **Enterprise Licensing, White-Label PR/Legal Agency Workshops, or Strategic Acquisition Inquiries**: Contact `yepinggu66@gmail.com` or open a GitHub Discussion on `yepinggu66/crisis-rehearsal`.
 
 > **Disclaimer**: This dossier is a deterministic strategic stress-test simulation and public market analysis produced by `Crisis Rehearsal Pro 0.5.0`. It is **not** financial, investment, legal, or regulatory advice.
