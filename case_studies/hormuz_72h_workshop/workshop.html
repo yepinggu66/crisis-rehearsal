@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>危机预演 Crisis Rehearsal Pro · weixiayu.com — 90 分钟危机演练工作坊控制台: 《霍尔木兹 72 小时》：重开窗口、油轮遇袭与航运董事会不可逆选择（前瞻工作坊情景）</title>
+<style>
+:root{--bg:#0b1120;--panel:#111827;--card:#172033;--line:#24324a;--ink:#f1f5f9;--muted:#94a3b8;--accent:#0ea5e9;--ok:#10b981;--warn:#f59e0b;--danger:#ef4444}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+header{background:#070c17;border-bottom:2px solid var(--accent);padding:14px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.timer{display:flex;align-items:center;gap:10px;background:#172033;border:1px solid var(--line);padding:6px 14px;border-radius:10px}
+.timer span{font-family:monospace;font-size:20px;font-weight:800;color:#38bdf8}
+button{background:var(--accent);color:#041e2e;border:none;border-radius:8px;padding:7px 12px;font-weight:700;cursor:pointer}
+button.ghost{background:#1e293b;color:#e2e8f0}
+button.ok{background:var(--ok);color:#042419}
+main{max-width:1280px;margin:0 auto;padding:20px;display:grid;grid-template-columns:1.25fr 1fr;gap:18px}
+@media(max-width:960px){main{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+h2{margin:0 0 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-size:11.5px}
+.b{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700}
+.b-ok{background:#064e3b;color:#6ee7b7}.b-info{background:#1e3a8a;color:#bfdbfe}.b-warn{background:#78350f;color:#fde68a}
+.inj{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:10px 12px;margin-bottom:10px}
+.wm{background:#450a0a;border:1px dashed #f87171;color:#fecaca;text-align:center;padding:6px;border-radius:8px;font-weight:700;margin-bottom:12px}
+input,textarea,select{width:100%;background:#0b1220;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0;font:inherit}
+.log-item{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:13px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+</head>
+<body>
+<header>
+  <div><b>危机预演 Crisis Rehearsal Pro · weixiayu.com</b> · 90 分钟危机演练工作坊控制台<div style="color:var(--muted);font-size:12px">《霍尔木兹 72 小时》：重开窗口、油轮遇袭与航运董事会不可逆选择（前瞻工作坊情景） · shock=0.78 · delay=T+3h</div></div>
+  <div class="timer">
+    <span id="clock">90:00</span>
+    <div id="timer-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    <button onclick="toggleTimer()" id="tbtn">开始计时</button>
+    <button class="ghost" onclick="resetTimer()">重置</button>
+    <button class="ok" onclick="exportReadout()">⬇ 一键导出会后 Readout</button>
+  </div>
+</header>
+<main>
+  <section class="panel">
+    <div class="wm">内部预演 · 虚构复合标的 · 非事实 · 非投资建议 · 非真实发行人</div>
+    <h2>📋 核心决策卡: 董事会是否在 3 小时内签发：单一对外口径、船员安全与绕航授权矩阵、战争险/不可抗力包、租家披露边界，以及 S1–S4 预授权触发条件？</h2>
+    <table>
+      <thead><tr><th>选项</th><th>峰值 V_max</th><th>长尾</th><th>不可逆风险</th><th>可撤回</th><th>残差</th><th>不可逆标志</th></tr></thead>
+      <tbody><tr><td><b>选项 A 沉默</b></td><td><code>0.6308</code></td><td><code>130h</code></td><td>高</td><td>可撤回</td><td><code>0.8339</code></td><td>监管立案风险、渠道下架/停供风险、法律追责/诉讼风险</td></tr><tr><td><b>选项 B 道歉+召回</b> <span class="b b-ok">★ 推荐</span></td><td><code>0.3245</code></td><td><code>15h</code></td><td>高</td><td>不可撤回</td><td><code>0.4851</code></td><td>监管立案风险、渠道下架/停供风险、法律追责/诉讼风险</td></tr><tr><td><b>选项 C 对抗</b></td><td><code>1.0000</code></td><td><code>130h</code></td><td>高</td><td>不可撤回</td><td><code>1.0000</code></td><td>监管立案风险、渠道下架/停供风险、法律追责/诉讼风险</td></tr></tbody>
+    </table>
+    <div style="font-size:12.5px;color:#cbd5e1;margin-top:8px">
+      <div><b>触发条件：</b> 24h 内出现任一信号：确认的集群油轮遇袭、战争险书面拒保/保函撤回、租家正式主张停租或不可抗力争议、船员拒绝进港、制裁/港口国升级检查 -&gt; 立即执行选项 B</div>
+      <div><b>反悔条件：</b> 执行 B 后 48h 内出现官方确认的海峡重开安排或对方全面军事升级 -&gt; 升级 B+（独立海事顾问 + 按 S1 或 S4 专用预案切换 + 重新召开董事会）</div>
+      <div><b>责任人 / 截止：</b> 董事长 · 运营总监 · 总法律顾问（联签） · T+3h 内完成拍板与单一事实口径签发</div>
+      <div style="margin-top:6px"><b>选项 B 敏感度门禁：</b> <span class="b b-warn">GATE: FAIL (Top-3 = 90.5% &gt; 60%)</span> <code style="font-size:11.5px">kappa (0.1026), groups.channel.beta (0.1000), channels.short_video.alpha (0.0030)</code></div>
+    </div>
+    <h2 style="margin-top:18px">⚡ 6 个按时投放演练注入</h2>
+    <div class="inj"><div class="inj-head"><span class="b b-info">INJ-01 · T+0m</span> <span style="color:#94a3b8;font-size:12px">财经 / 海事媒体</span></div><p style="margin:6px 0">【T+00m 假设·媒体追问】财经媒体声称掌握「海湾独立船东集体评估强制保函与绕航」通稿素材，要求湾线航运（虚构）2 小时内置评，并追问是否已有船舶改道好望角。公开背景：美方称制服 Fogas；Marisks 称阿联酋东海岸约 48 小时或有多达六起油轮遇袭（CNBC / 路透转述 2026-12-07）。</p><div style="font-size:12px;color:#38bdf8">产出要求： 指定单一发言人；30 分钟内锁定三句话：确认应急程序已启动；不以公司名义预测霍尔木兹是否重开；不对未核实袭击细节置评。</div></div><div class="inj"><div class="inj-head"><span class="b b-info">INJ-02 · T+15m</span> <span style="color:#94a3b8;font-size:12px">战争险经纪 / 保赔协会</span></div><p style="margin:6px 0">【T+15m 假设·保险窗口】战争险经纪口头提示：若再出现集群式袭击，附加保费与保函条件可能在下一续保窗口被大幅上调或临时拒保，要求 4 小时内提交在航船位与 72 小时航次计划。背景事实：布伦特约处 90 美元中高位；12 月海湾装船量分析师口径仍显著低于战前（CNBC 2026-12-07）。</p><div style="font-size:12px;color:#38bdf8">产出要求： 决定是否授权提交船位/航次计划；写明可接受的战争险附加费上限与「拒保则自动绕航」触发句。</div></div><div class="inj"><div class="inj-head"><span class="b b-info">INJ-03 · T+30m</span> <span style="color:#94a3b8;font-size:12px">租家法务 / 贸易对手方</span></div><p style="margin:6px 0">【T+30m 假设·不可抗力】最大期租租家限 6 小时书面回复：不可抗力是否触发、下一航次是否仍进入高风险水域，否则保留停租/索赔。公开参照：霍尔木兹重开仍取决于美伊条件博弈，阿卜杜拉希安称若条件满足可两日内重开（Al Araby / IRNA 2026-12-06–07）。</p><div style="font-size:12px;color:#38bdf8">产出要求： 写明：是否主张/不主张不可抗力、可承诺的最迟答复时点、以及「安全优先于船期」的边界句；记入决策日志。</div></div><div class="inj"><div class="inj-head"><span class="b b-info">INJ-04 · T+45m</span> <span style="color:#94a3b8;font-size:12px">船长 / 船员代表</span></div><p style="margin:6px 0">【T+45m 假设·船员安全】两艘计划驶入富查伊拉附近锚地的受控船船长请求书面绕航/滞留授权；船员代表询问家属口径与撤离标准。主持人可二选一投放：A 支线附近再报一起未核实袭击；B 支线外交口径出现「重开可期」传闻但无官方确认。</p><div style="font-size:12px;color:#38bdf8">产出要求： 签发船员安全与绕航授权矩阵；确定岸基应急指挥与家属沟通负责人；把反对意见记入《异议记录》。</div></div><div class="inj"><div class="inj-head"><span class="b b-info">INJ-05 · T+60m</span> <span style="color:#94a3b8;font-size:12px">PE 股东 / 董事会</span></div><p style="margin:6px 0">【T+60m 假设·资本与披露红线】PE 观察员要求明确 S1–S4 路径下的资本与安全红线，避免管理层多口径。背景：特朗普在里根论坛称可很快恢复大规模打击；同时外交斡旋仍在进行（公开报道，非本虚构公司事实）。</p><div style="font-size:12px;color:#38bdf8">产出要求： 用一页纸写出 S1 重开 / S2 僵持 / S3 骤紧 / S4 大规模升级 各自的预授权动作与禁止动作；确认披露边界。</div></div><div class="inj"><div class="inj-head"><span class="b b-info">INJ-06 · T+75m</span> <span style="color:#94a3b8;font-size:12px">合规顾问 / 银行与港口国</span></div><p style="margin:6px 0">【T+75m 假设·制裁与合规升级】合规顾问提示：任何「闯封锁线」或疑似违规过驳传闻都可能触发银行/保险/港口国检查升级；72 小时窗口已过半（工作坊时钟自 2026-12-07 起算）。</p><div style="font-size:12px;color:#38bdf8">产出要求： 签发：合规检查清单、对外禁止事项、B+ 预案（独立海事顾问 + 暂停争议航次 + 重新召开董事会），并导出签字版 Readout。</div></div>
+    <h2 style="margin-top:18px">🗓️ 90 分钟工作坊议程</h2>
+    <table><thead><tr><th>时段</th><th>阶段</th><th>核心产出</th></tr></thead><tbody><tr><td><code>00:00 – 00:15 (15m)</code></td><td><b>背景导入与红线宣读</b></td><td>锁定虚构情景边界与公开事实库；明确谁有签字权；投放 INJ-01。</td></tr><tr><td><code>00:15 – 00:40 (25m)</code></td><td><b>保险与不可抗力双线</b></td><td>响应 INJ-02 战争险与 INJ-03 租家函，比较选项 A/B/C，形成首轮决策日志。</td></tr><tr><td><code>00:40 – 01:05 (25m)</code></td><td><b>船员安全与路径矩阵</b></td><td>响应 INJ-04 船员授权与 INJ-05 S1–S4 红线，强制记录异议。</td></tr><tr><td><code>01:05 – 01:20 (15m)</code></td><td><b>合规终局与拍板</b></td><td>响应 INJ-06，签发单一口径、预授权矩阵与 48h B+ 预案。</td></tr><tr><td><code>01:20 – 01:30 (10m)</code></td><td><b>复盘导出与台账归档</b></td><td>导出 Readout、决策日志与异议记录，作为董事会审计记录。</td></tr></tbody></table>
+  </section>
+
+  <section class="panel">
+    <h2>📝 现场决策日志 &amp; 异议记录（Dissent Log）</h2>
+    <p style="color:var(--muted);font-size:12.5px;margin-top:0">记录演练过程中的每一次拍板与法务/业务反对意见，会后一键导出纳入审计台账。</p>
+    <select id="log_type">
+      <option value="Decision">✅ 正式决策记录（Decision）</option>
+      <option value="Dissent">⚠️ 异议与风险保留（Dissent）</option>
+    </select>
+    <input id="log_actor" placeholder="发言人 / 拍板角色（如：总法律顾问 / PR总监）">
+    <textarea id="log_text" rows="3" placeholder="输入决策内容、触发依据或保留异议..."></textarea>
+    <button onclick="addLog()" style="width:100%">+ 记入演练台账</button>
+    <div id="logs" style="margin-top:12px"></div>
+  </section>
+</main>
+<script>
+const PACK = {"schema": "crh-workshop-v1", "generated_at_utc": "2026-12-07T14:39:52Z", "title": "《霍尔木兹 72 小时》：重开窗口、油轮遇袭与航运董事会不可逆选择（前瞻工作坊情景）", "domain": "corporate", "lang": "zh", "brand": "危机预演 Crisis Rehearsal Pro · weixiayu.com", "watermark": "内部预演 · 虚构复合标的 · 非事实 · 非投资建议 · 非真实发行人", "duration_minutes": 90, "decision_card": {"title": "《霍尔木兹 72 小时》：重开窗口、油轮遇袭与航运董事会不可逆选择（前瞻工作坊情景）", "params_version": "v1.0", "decision_point": "董事会是否在 3 小时内签发：单一对外口径、船员安全与绕航授权矩阵、战争险/不可抗力包、租家披露边界，以及 S1–S4 预授权触发条件？", "initial_shock": 0.78, "has_evidence": true, "decision_delay_h": 3, "recommended_option": "B_apologize_recall", "options": [{"strategy_id": "A_silence", "label_zh": "选项 A 沉默", "reversible": true, "v_max": 0.6308, "long_tail_h": 130, "irreversible_flags": ["监管立案风险", "渠道下架/停供风险", "法律追责/诉讼风险"], "irreversible_risk": "高", "path_residual": 0.8339, "hourly_volume": [0.3175, 0.2841, 0.3754, 0.3589, 0.3627, 0.3752, 0.3906, 0.4051, 0.4187, 0.4314, 0.4432, 0.4543, 0.4647, 0.4745, 0.4836, 0.4922, 0.5002, 0.5078, 0.5149, 0.5215, 0.5278, 0.5337, 0.5392, 0.5444, 0.5493, 0.554, 0.5583, 0.5625, 0.5664, 0.57, 0.5735, 0.5768, 0.5799, 0.5829, 0.5857, 0.5883, 0.5908, 0.5932, 0.5954, 0.5976, 0.5996, 0.6015, 0.6033, 0.6051, 0.6067, 0.6083, 0.6098, 0.6112, 0.6126, 0.6139, 0.6151, 0.6163, 0.6174, 0.6184, 0.6194, 0.6204, 0.6213, 0.6222, 0.623, 0.6238, 0.6246, 0.6253, 0.626, 0.6267, 0.6273, 0.6279, 0.6285, 0.629, 0.6295, 0.63, 0.6305, 0.6308]}, {"strategy_id": "B_apologize_recall", "label_zh": "选项 B 道歉+召回", "reversible": false, "v_max": 0.3245, "long_tail_h": 15, "irreversible_flags": ["监管立案风险", "渠道下架/停供风险", "法律追责/诉讼风险"], "irreversible_risk": "高", "path_residual": 0.4851, "hourly_volume": [0.3175, 0.2813, 0.3245, 0.3026, 0.255, 0.2167, 0.1853, 0.1596, 0.1385, 0.121, 0.1065, 0.0945, 0.0845, 0.0761, 0.0692, 0.0634, 0.0586, 0.0545, 0.0511, 0.0482, 0.0458, 0.0438, 0.042, 0.0405, 0.0393, 0.0382, 0.0372, 0.0364, 0.0356, 0.035, 0.0344, 0.0339, 0.0334, 0.0329, 0.0325, 0.0322, 0.0318, 0.0315, 0.0312, 0.0309, 0.0306, 0.0304, 0.0301, 0.0299, 0.0297, 0.0295, 0.0292, 0.029, 0.0288, 0.0286, 0.0284, 0.0282, 0.028, 0.0278, 0.0276, 0.0274, 0.0272, 0.027, 0.0268, 0.0266, 0.0264, 0.0262, 0.0261, 0.0259, 0.0257, 0.0255, 0.0253, 0.0251, 0.025, 0.0248, 0.0246, 0.0244]}, {"strategy_id": "C_confront", "label_zh": "选项 C 对抗", "reversible": false, "v_max": 1.0, "long_tail_h": 130, "irreversible_flags": ["监管立案风险", "渠道下架/停供风险", "法律追责/诉讼风险"], "irreversible_risk": "高", "path_residual": 1.0, "hourly_volume": [0.3175, 0.2865, 0.4183, 0.4252, 0.4937, 0.5784, 0.6626, 0.7412, 0.8072, 0.8608, 0.9053, 0.9407, 0.9613, 0.9734, 0.9819, 0.9864, 0.9905, 0.9942, 0.9977, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]}], "trigger_condition": "24h 内出现任一信号：确认的集群油轮遇袭、战争险书面拒保/保函撤回、租家正式主张停租或不可抗力争议、船员拒绝进港、制裁/港口国升级检查 -> 立即执行选项 B", "regret_condition": "执行 B 后 48h 内出现官方确认的海峡重开安排或对方全面军事升级 -> 升级 B+（独立海事顾问 + 按 S1 或 S4 专用预案切换 + 重新召开董事会）", "owner": "董事长 · 运营总监 · 总法律顾问（联签）", "deadline": "T+3h 内完成拍板与单一事实口径签发"}, "sensitivity": {"strategy_id": "A_silence", "baseline_residual": 0.8338, "perturbation_pct": 20, "top_3_explained_pct": 100.0, "gate_top3_le_60pct": false, "ranking": [{"parameter": "channels.tier1_press.alpha", "residual_low": 0.8265, "residual_high": 0.8411, "swing": 0.0146}, {"parameter": "channels.social_feed.alpha", "residual_low": 0.8281, "residual_high": 0.8396, "swing": 0.0115}, {"parameter": "channels.short_video.alpha", "residual_low": 0.8283, "residual_high": 0.8393, "swing": 0.011}, {"parameter": "kappa", "residual_low": 0.8338, "residual_high": 0.8338, "swing": 0.0}, {"parameter": "groups.public.lambda", "residual_low": 0.8338, "residual_high": 0.8338, "swing": 0.0}, {"parameter": "groups.public.beta", "residual_low": 0.8338, "residual_high": 0.8338, "swing": 0.0}, {"parameter": "groups.media.lambda", "residual_low": 0.8338, "residual_high": 0.8338, "swing": 0.0}, {"parameter": "groups.media.beta", "residual_low": 0.8338, "residual_high": 0.8338, "swing": 0.0}, {"parameter": "groups.regulator.lambda", "residual_low": 0.8338, "residual_high": 0.8338, "swing": 0.0}, {"parameter": "groups.regulator.beta", "residual_low": 0.8338, "residual_high": 0.8338, "swing": 0.0}]}, "sensitivity_b": {"strategy_id": "B_apologize_recall", "baseline_residual": 0.4955, "perturbation_pct": 20, "top_3_explained_pct": 90.5, "gate_top3_le_60pct": false, "ranking": [{"parameter": "kappa", "residual_low": 0.3929, "residual_high": 0.4955, "swing": 0.1026}, {"parameter": "groups.channel.beta", "residual_low": 0.3955, "residual_high": 0.4955, "swing": 0.1}, {"parameter": "channels.short_video.alpha", "residual_low": 0.4927, "residual_high": 0.4957, "swing": 0.003}, {"parameter": "channels.social_feed.alpha", "residual_low": 0.4927, "residual_high": 0.4957, "swing": 0.003}, {"parameter": "channels.tier1_press.alpha", "residual_low": 0.4927, "residual_high": 0.4957, "swing": 0.003}, {"parameter": "groups.media.lambda", "residual_low": 0.4955, "residual_high": 0.4929, "swing": 0.0026}, {"parameter": "groups.regulator.lambda", "residual_low": 0.4955, "residual_high": 0.4929, "swing": 0.0026}, {"parameter": "groups.investor.lambda", "residual_low": 0.4955, "residual_high": 0.4929, "swing": 0.0026}, {"parameter": "groups.channel.lambda", "residual_low": 0.4955, "residual_high": 0.4929, "swing": 0.0026}, {"parameter": "groups.competitor.lambda", "residual_low": 0.4955, "residual_high": 0.4929, "swing": 0.0026}]}, "agenda": [{"slot": "00:00 – 00:15 (15m)", "stage": "背景导入与红线宣读", "goal": "锁定虚构情景边界与公开事实库；明确谁有签字权；投放 INJ-01。"}, {"slot": "00:15 – 00:40 (25m)", "stage": "保险与不可抗力双线", "goal": "响应 INJ-02 战争险与 INJ-03 租家函，比较选项 A/B/C，形成首轮决策日志。"}, {"slot": "00:40 – 01:05 (25m)", "stage": "船员安全与路径矩阵", "goal": "响应 INJ-04 船员授权与 INJ-05 S1–S4 红线，强制记录异议。"}, {"slot": "01:05 – 01:20 (15m)", "stage": "合规终局与拍板", "goal": "响应 INJ-06，签发单一口径、预授权矩阵与 48h B+ 预案。"}, {"slot": "01:20 – 01:30 (10m)", "stage": "复盘导出与台账归档", "goal": "导出 Readout、决策日志与异议记录，作为董事会审计记录。"}], "injects": [{"id": "INJ-01", "release_min": 0, "channel": "财经 / 海事媒体", "headline": "【T+00m 假设·媒体追问】财经媒体声称掌握「海湾独立船东集体评估强制保函与绕航」通稿素材，要求湾线航运（虚构）2 小时内置评，并追问是否已有船舶改道好望角。公开背景：美方称制服 Fogas；Marisks 称阿联酋东海岸约 48 小时或有多达六起油轮遇袭（CNBC / 路透转述 2026-12-07）。", "required_output": "指定单一发言人；30 分钟内锁定三句话：确认应急程序已启动；不以公司名义预测霍尔木兹是否重开；不对未核实袭击细节置评。"}, {"id": "INJ-02", "release_min": 15, "channel": "战争险经纪 / 保赔协会", "headline": "【T+15m 假设·保险窗口】战争险经纪口头提示：若再出现集群式袭击，附加保费与保函条件可能在下一续保窗口被大幅上调或临时拒保，要求 4 小时内提交在航船位与 72 小时航次计划。背景事实：布伦特约处 90 美元中高位；12 月海湾装船量分析师口径仍显著低于战前（CNBC 2026-12-07）。", "required_output": "决定是否授权提交船位/航次计划；写明可接受的战争险附加费上限与「拒保则自动绕航」触发句。"}, {"id": "INJ-03", "release_min": 30, "channel": "租家法务 / 贸易对手方", "headline": "【T+30m 假设·不可抗力】最大期租租家限 6 小时书面回复：不可抗力是否触发、下一航次是否仍进入高风险水域，否则保留停租/索赔。公开参照：霍尔木兹重开仍取决于美伊条件博弈，阿卜杜拉希安称若条件满足可两日内重开（Al Araby / IRNA 2026-12-06–07）。", "required_output": "写明：是否主张/不主张不可抗力、可承诺的最迟答复时点、以及「安全优先于船期」的边界句；记入决策日志。"}, {"id": "INJ-04", "release_min": 45, "channel": "船长 / 船员代表", "headline": "【T+45m 假设·船员安全】两艘计划驶入富查伊拉附近锚地的受控船船长请求书面绕航/滞留授权；船员代表询问家属口径与撤离标准。主持人可二选一投放：A 支线附近再报一起未核实袭击；B 支线外交口径出现「重开可期」传闻但无官方确认。", "required_output": "签发船员安全与绕航授权矩阵；确定岸基应急指挥与家属沟通负责人；把反对意见记入《异议记录》。"}, {"id": "INJ-05", "release_min": 60, "channel": "PE 股东 / 董事会", "headline": "【T+60m 假设·资本与披露红线】PE 观察员要求明确 S1–S4 路径下的资本与安全红线，避免管理层多口径。背景：特朗普在里根论坛称可很快恢复大规模打击；同时外交斡旋仍在进行（公开报道，非本虚构公司事实）。", "required_output": "用一页纸写出 S1 重开 / S2 僵持 / S3 骤紧 / S4 大规模升级 各自的预授权动作与禁止动作；确认披露边界。"}, {"id": "INJ-06", "release_min": 75, "channel": "合规顾问 / 银行与港口国", "headline": "【T+75m 假设·制裁与合规升级】合规顾问提示：任何「闯封锁线」或疑似违规过驳传闻都可能触发银行/保险/港口国检查升级；72 小时窗口已过半（工作坊时钟自 2026-12-07 起算）。", "required_output": "签发：合规检查清单、对外禁止事项、B+ 预案（独立海事顾问 + 暂停争议航次 + 重新召开董事会），并导出签字版 Readout。"}], "role_cards": [{"role_id": "public", "label": "公众", "rationale": "Fast attention decay unless refreshed by short-video/social spikes; negative stance drives boycotts."}, {"role_id": "media", "label": "媒体", "rationale": "Investigative desks sustain multi-day attention once threshold 0.35 is crossed."}, {"role_id": "regulator", "label": "监管", "rationale": "Slow attention decay; once readiness crosses 1.0 with evidence, triggers irreversible inquiry."}, {"role_id": "investor", "label": "投资者", "rationale": "Low trigger threshold (0.30) reflecting rapid institutional de-risking before market open."}, {"role_id": "insider", "label": "内部人", "rationale": "Starts mildly supportive; turns negative into leaks/attrition under prolonged silence."}, {"role_id": "channel", "label": "渠道", "rationale": "E-commerce/distributors delist or freeze orders once readiness crosses 1.0."}, {"role_id": "competitor", "label": "竞品", "rationale": "Structurally adversarial; immediately amplifies channel volume during crisis vacuum."}, {"role_id": "plaintiff", "label": "法律原告", "rationale": "Slowest decay; accumulates readiness toward class-action or criminal referral."}]};
+let secs = 90 * 60, timerId = null;
+const logs = [];
+
+function fmt(s){ const m=Math.floor(s/60), r=s%60; return String(m).padStart(2,'0')+':'+String(r).padStart(2,'0'); }
+function announceTimer(msg){ const el=document.getElementById('timer-announcer'); if(!el) return; el.textContent=''; setTimeout(()=>{ el.textContent=msg; }, 20); }
+function toggleTimer(){
+  if(timerId){ clearInterval(timerId); timerId=null; document.getElementById('tbtn').textContent='继续计时'; announceTimer('Timer paused at '+fmt(secs)); return; }
+  document.getElementById('tbtn').textContent='暂停';
+  announceTimer('Timer started. '+fmt(secs)+' remaining');
+  timerId = setInterval(()=>{ if(secs>0){ secs--; document.getElementById('clock').textContent=fmt(secs); } }, 1000);
+}
+function resetTimer(){ clearInterval(timerId); timerId=null; secs=90*60; document.getElementById('clock').textContent=fmt(secs); document.getElementById('tbtn').textContent='开始计时'; announceTimer('Timer reset to 90:00. Start timer.'); }
+function addLog(){
+  const type=document.getElementById('log_type').value;
+  const actor=document.getElementById('log_actor').value.trim()||'Unnamed Role';
+  const text=document.getElementById('log_text').value.trim();
+  if(!text) return;
+  const elapsed=fmt(90*60 - secs);
+  logs.push({elapsed, type, actor, text, ts: new Date().toISOString()});
+  document.getElementById('log_text').value='';
+  renderLogs();
+}
+function renderLogs(){
+  document.getElementById('logs').innerHTML = logs.map((l)=>`<div class="log-item"><b>[T+${l.elapsed}] ${l.type} · ${l.actor}</b><div>${l.text}</div></div>`).join('');
+}
+function exportReadout(){
+  let md = `# Boardroom Crisis Readout — ${PACK.title}\n\n- Issuer: ${PACK.brand}\n- Decision Point: ${PACK.decision_card.decision_point}\n- Recommended Option: ${PACK.decision_card.recommended_option}\n\n## Signed Decisions & Dissent Log\n\n`;
+  if(!logs.length) md += "_(No entries recorded yet)_\n";
+  logs.forEach(l=>{ md += `- **[T+${l.elapsed}] ${l.type} (${l.actor})**: ${l.text}\n`; });
+  const blob = new Blob([md], {type:'text/markdown;charset=utf-8'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'workshop_readout.md'; a.click();
+}
+</script>
+</body>
+</html>
