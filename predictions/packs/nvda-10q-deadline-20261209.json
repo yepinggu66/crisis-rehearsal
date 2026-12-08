@@ -1,0 +1,31 @@
+{
+  "pack_id": "nvda-10q-deadline-20261209",
+  "entity": "NVIDIA Corporation (NVDA)",
+  "crisis_type": "财务造假",
+  "t0": "2026-12-09",
+  "trigger": "10-Q 五日延期窗于 2026-12-09 17:30 ET 截止；部分董事倾向再拖，财务团队预期当日完成，董事会今夜须决定按期提交还是再次延期",
+  "facts": [
+    "2026-12-04 公司提交 NT 10-Q（Form 12b-25），称将在五个日历日延期内提交 Q3 FY27（截至 2026-10-25）10-Q",
+    "NT 10-Q 披露：董事会自 2026-11-08 起对 CEO 与 Megaspeed 前高管关系等事项开展独立调查，并审查出口管制合规",
+    "NT 10-Q 已披露 ICFR 重大缺陷（tone at the top、关系申报失效），并称 FY2026 内控有效性结论及 PwC 内控报告不应再被依赖",
+    "Semafor 2026-12-07：部分董事希望再拖；财务团队仍预期周三完成；变更范围可能从扩大风险因素/内控披露到 Megaspeed 相关收入重分类",
+    "12b-25 只给一次五日延期；超期即不再 current，可能限制融资与约 1500 亿美元回购，并触发 Nasdaq 缺陷通知",
+    "2026-12-04 公告当日股价约跌 7.8%"
+  ],
+  "signals": [
+    "截至 2026-12-09 03:11 Asia/Shanghai，EDGAR 上尚无 Q3 FY27 10-Q，最近一份公司提交为 2026-12-04 NT 10-Q",
+    "董事会内部对按期提交存在分歧（Semafor 匿名信源）",
+    "公司发言人对 Semafor 拒绝置评"
+  ],
+  "paths": {
+    "A": "再拖：不在 12-09 截止前提交，接受 delinquent 与 Nasdaq 缺陷通知，换取更完整的调查与披露",
+    "B": "按期提交并扩大披露：截止前提交 10-Q，扩大风险因素与内控/重大缺陷披露，如需则对 Megaspeed 相关收入重分类并说明",
+    "C": "按期提交但最小化披露：截止前提交，仅沿用 NT 10-Q 口径，不做重分类，对外强调调查未发现错报"
+  },
+  "channels": ["SEC EDGAR", "财经媒体", "投资者关系", "Nasdaq"],
+  "sources": [
+    "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
+  ]
+}

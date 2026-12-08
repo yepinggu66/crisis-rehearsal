@@ -1,0 +1,128 @@
+﻿python : INFO    crh.service: rehearsal started [pack=nvda-10q-deadline-20261209 engine=offline]
+所在位置 C:\Users\pingguye\AppData\Local\Temp\ps-script-afb725e7-bf07-4b46-b4fd-fffc7a6c8fb4.ps1:691 字符: 16
++ ...  rehearse"; python -m crh --json rehearse --pack $pp --engine offline ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO    crh.ser...engine=offline]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+{
+  "pack_id": "nvda-10q-deadline-20261209",
+  "entity": "NVIDIA Corporation (NVDA)",
+  "crisis_type": "财务造假",
+  "t0": "2026-12-09",
+  "engine": "offline",
+  "engine_version": "1.0.0",
+  "generated_at": "2026-12-08T19:13:06Z",
+  "input_fingerprint": "bd8547dcc31d4ee9",
+  "risks": [
+    {
+      "rank": 1,
+      "label": "股价与投资者压力",
+      "archetype": "investor_pressure",
+      "score": 0.7683,
+      "confidence": "高",
+      "rationale": "类型先验 0.90；文本命中 2 个关键词；压力方 investor",
+      "evidence": [
+        "股价",
+        "公告",
+        "压力方：investor"
+      ]
+    },
+    {
+      "rank": 2,
+      "label": "做空与财务质疑",
+      "archetype": "short_seller",
+      "score": 0.6642,
+      "confidence": "高",
+      "rationale": "类型先验 0.95；文本命中 1 个关键词；压力方 investor",
+      "evidence": [
+        "财务",
+        "压力方：investor"
+      ]
+    },
+    {
+      "rank": 3,
+      "label": "媒体二次调查曝光",
+      "archetype": "media_second_wave",
+      "score": 0.4692,
+      "confidence": "中",
+      "rationale": "类型先验 0.65；文本命中 1 个关键词；压力方 未识别",
+      "evidence": [
+        "调查"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "at": "T+0h",
+      "label": "首发",
+      "channel": "财经媒体",
+      "volume_index": 50,
+      "drivers": [
+        "股价与投资者压力"
+      ]
+    },
+    {
+      "at": "T+6h",
+      "label": "扩散",
+      "channel": "财经媒体",
+      "volume_index": 77,
+      "drivers": [
+        "做空与财务质疑"
+      ]
+    },
+    {
+      "at": "T+24h",
+      "label": "高潮",
+      "channel": "财经媒体",
+      "volume_index": 65,
+      "drivers": [
+        "媒体二次调查曝光",
+        "做空与财务质疑"
+      ]
+    },
+    {
+      "at": "T+72h",
+      "label": "长尾",
+      "channel": "财经媒体",
+      "volume_index": 23,
+      "drivers": [
+        "内部人举报或爆料",
+        "做空与财务质疑"
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "key": "A",
+      "label": "再拖：不在 12-09 截止前提交，接受 delinquent 与 Nasdaq 缺陷通知，换取更完整的调查与披露",
+      "residual_risk": 0.6339,
+      "verdict": "高风险",
+      "rationale": "沉默观望；残差 0.63；覆盖不足：股价与投资者压力、做空与财务质疑、媒体二次调查曝光"
+    },
+    {
+      "key": "B",
+      "label": "按期提交并扩大披露：截止前提交 10-Q，扩大风险因素与内控/重大缺陷披露，如需则对 Megaspeed 相关收入重分类并说明",
+      "residual_risk": 0.5388,
+      "verdict": "可接受",
+      "rationale": "道歉与处置；残差 0.54；覆盖不足：股价与投资者压力、做空与财务质疑、媒体二次调查曝光"
+    },
+    {
+      "key": "C",
+      "label": "按期提交但最小化披露：截止前提交，仅沿用 NT 10-Q 口径，不做重分类，对外强调调查未发现错报",
+      "residual_risk": 0.7924,
+      "verdict": "高风险",
+      "rationale": "对抗与甩锅；残差 0.79；覆盖不足：股价与投资者压力、做空与财务质疑、媒体二次调查曝光"
+    }
+  ],
+  "notes": [
+    "Deterministic rule engine: it reproduces the same ranking for the same pack on every machine.",
+    "It is a baseline, not a forecast. It does not model network structure or agent behaviour.",
+    "Its output is not comparable to the LLM-judged 82.2% backtest; different rubric, different judge.",
+    "crh 0.5.0; ontology 1.0"
+  ],
+  "files": {
+    "html": "E:\\Deep seek-002\\crisis-rehearsal-pro\\predictions\\2026-12-09_nvda_10q\\dossier\\dossier-nvda-10q-deadline-20261209.html",
+    "markdown": "E:\\Deep seek-002\\crisis-rehearsal-pro\\predictions\\2026-12-09_nvda_10q\\dossier\\dossier-nvda-10q-deadline-20261209.md"
+  }
+}
