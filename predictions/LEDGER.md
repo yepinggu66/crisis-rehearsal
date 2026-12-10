@@ -28,3 +28,10 @@ Running mean Brier (scored events): – (none scored yet)
 
 ---
 Synthetic tabletop exercise, not investment advice. Contact: yepinggu6@gmail.com
+
+### NVDA-20261209-1 (E1) — NVIDIA Q3 FY27 10-Q filed by 2026-12-09 17:30 ET?
+- Prior probability: 0.60
+- Outcome o: 1 (YES, filed on time)
+- Brier: (0.60 − 1)² = 0.16
+- Evidence: EDGAR 10-Q, accession 0001045810-26-000101, filing date 2026-12-09, accepted 2026-12-09 16:41:29 ET (21:41:29 UTC; 2026-12-10 05:41:29 Asia/Shanghai). https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+- Scored (判定时间): 2026-12-10 06:50 Asia/Shanghai
