@@ -99,7 +99,17 @@ function addLog(){
   renderLogs();
 }
 function renderLogs(){
-  document.getElementById('logs').innerHTML = logs.map((l)=>`<div class="log-item"><b>[T+${l.elapsed}] ${l.type} · ${l.actor}</b><div>${l.text}</div></div>`).join('');
+  const box = document.getElementById('logs');
+  box.replaceChildren(...logs.map((l)=>{
+    const item = document.createElement('div');
+    item.className = 'log-item';
+    const b = document.createElement('b');
+    b.textContent = `[T+${l.elapsed}] ${l.type} · ${l.actor}`;
+    const body = document.createElement('div');
+    body.textContent = l.text;
+    item.append(b, body);
+    return item;
+  }));
 }
 function exportReadout(){
   let md = `# Boardroom Crisis Readout — ${PACK.title}\n\n- Issuer: ${PACK.brand}\n- Decision Point: ${PACK.decision_card.decision_point}\n- Recommended Option: ${PACK.decision_card.recommended_option}\n\n## Signed Decisions & Dissent Log\n\n`;
