@@ -16,7 +16,7 @@ Times: ET = America/New_York; CST = Asia/Shanghai (UTC+8). "Submitted" = the fir
 
 | ID | Event / 事件 | Submitted / 提交时间 | Resolves / 判定时间 | p | Label | Outcome | Brier |
 |---|---|---|---|---|---|---|---|
-| NVDA-20261209-1 | NVDA files the Q3 FY27 Form 10-Q on EDGAR by 2026-12-09 17:30 ET | see commit of `2026-12-09_nvda_10q_deadline.md` | 2026-12-09 17:30 ET / 2026-12-10 06:30 CST | 0.60 | analyst (engine-referenced) | pending | – |
+| NVDA-20261209-1 | NVDA files the Q3 FY27 Form 10-Q on EDGAR by 2026-12-09 17:30 ET | see commit of `2026-12-09_nvda_10q_deadline.md` | 2026-12-09 17:30 ET / 2026-12-10 06:30 CST | 0.60 | analyst (engine-referenced) | YES | 0.16 |
 | NVDA-20261209-2 | If filed: 10-Q states disclosure controls NOT effective **and** adds a new investigation/Megaspeed/material-weakness risk factor | same | 2026-12-16 17:30 ET / 2026-12-17 06:30 CST | 0.85 | analyst (conditional) | pending | – |
 | NVDA-20261209-3 | NVIDIA discloses a reclassification/revision of Megaspeed-related revenue | same | 2026-12-16 17:30 ET / 2026-12-17 06:30 CST | 0.30 | analyst | pending | – |
 | NVDA-20261209-4 | NVIDIA announces buybacks suspended, paused or currently restricted | same | 2026-12-16 17:30 ET / 2026-12-17 06:30 CST | 0.15 | analyst | pending | – |
@@ -24,7 +24,7 @@ Times: ET = America/New_York; CST = Asia/Shanghai (UTC+8). "Submitted" = the fir
 
 Full definitions and resolution rules: [`2026-12-09_nvda_10q_deadline.md`](2026-12-09_nvda_10q_deadline.md).
 
-Running mean Brier (scored events): – (none scored yet)
+Running mean Brier (scored events): 0.16 (1 scored event)
 
 ---
 Synthetic tabletop exercise, not investment advice. Contact: yepinggu6@gmail.com
@@ -35,3 +35,10 @@ Synthetic tabletop exercise, not investment advice. Contact: yepinggu6@gmail.com
 - Brier: (0.60 − 1)² = 0.16
 - Evidence: EDGAR 10-Q, accession 0001045810-26-000101, filing date 2026-12-09, accepted 2026-12-09 16:41:29 ET (21:41:29 UTC; 2026-12-10 05:41:29 Asia/Shanghai). https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
 - Scored (判定时间): 2026-12-10 06:50 Asia/Shanghai
+
+### Summary table sync — 2026-12-12 Asia/Shanghai
+- The summary table above is updated so NVDA-20261209-1 shows the E1 result already appended below on 2026-12-10: Outcome YES, Brier 0.16.
+- The pre-registered probability 0.60 and the appended E1 record are unchanged.
+- Running mean Brier is updated from none scored yet to 0.16, over the 1 scored event.
+- E2–E5 remain pending until 2026-12-16 17:30 ET / 2026-12-17 06:30 Asia/Shanghai.
+- The earlier pending cells remain in git history at commit f622ba1.
