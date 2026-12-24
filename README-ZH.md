@@ -50,7 +50,8 @@ crh demo --out demo
 架构与数据契约：[docs/architecture.md](docs/architecture.md) · 架构图：[docs/assets/architecture.svg](docs/assets/architecture.svg)。
 
 ### 最新 V0.5 实战推演档案（官网：[weixiayu.cn 中国区](https://weixiayu.cn/) ｜ [weixiayu.com 国际旗舰站](https://weixiayu.com/) ｜ [weixiayu.site AI Studio](https://weixiayu.site/)）
-- 🏦 [**最新（2026-12-21）— 央行喊话囤现金与华尔街 AI 攻击警报：圣诞周支付中断谣言、ATM 挤兑与 3 道流动性决策演练**](case_studies/central_bank_cash_warning_ai_payment_run_drill.md) ｜ [**在线体验 3D 勒索/流动性演练台**](https://weixiayu.com/ransomware-sim/)
+- ♟️ [**最新（2026-12-24）— 1 月 5 日 USTR 301 截止最后 12 天 + FinCEN 30% 吹哨人悬赏：首个搭载「阳谋破局（The Overt Play）」决策演练**](case_studies/ustr_301_jan5_fincen_whistleblower_overt_play_drill.md) ｜ [**在线体验 3D 阳谋演练台**](https://weixiayu.com/ransomware-sim/)
+- 🏦 [**央行喊话囤现金与华尔街 AI 攻击警报（2026-12-21）：圣诞周支付中断谣言、ATM 挤兑与 3 道流动性决策演练**](case_studies/central_bank_cash_warning_ai_payment_run_drill.md)
 - 🛡️ [**3 小时自主 AI 攻击潮（2026-12-20，圣诞假期真空）：机器速度破防、供应链连带泄露与 3 道事前决策演练**](case_studies/autonomous_ai_3h_breach_holiday_drill.md)
 - [《霍尔木兹 72 小时》（2026-12-07）](./case_studies/hormuz_72h_rehearsal.md) — 虚构油轮船东在海峡「重开 vs 升级」窗口的前瞻董事会工作坊（离线包见 `case_studies/hormuz_72h_workshop/`）。
 - ✍️ [**《12·9 签字窗口》（2026-12-07）：SPA 签署前 72 小时泄漏、MAC/重谈、融资摇摆与董事会演练（前瞻工作坊 / 虚构复合标的）**](case_studies/signing_window_1209_rehearsal.md)
